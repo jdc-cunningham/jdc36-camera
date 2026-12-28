@@ -4,7 +4,7 @@
 
 Thinking of a design like this
 
-<img src="./devlog-images/gray-design.JPG"/>
+<img src="./devlog-images/jdc36-gray.JPG"/>
 
 No real reason for the design other than the parts, probably seen something that looks similar
 
