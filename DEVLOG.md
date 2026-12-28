@@ -1,3 +1,17 @@
+### 12/7/2026
+
+10:03 PM
+
+Thinking of a design like this
+
+<img src="./devlog-images/gray-design.JPG"/>
+
+No real reason for the design other than the parts, probably seen something that looks similar
+
+Have that in mind like Nikon with the huge battery grips
+
+---
+
 ### 12/26/2026
 
 9:29 PM
