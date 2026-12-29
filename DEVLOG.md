@@ -1,4 +1,24 @@
-### 12/7/2026
+### 12/29/2026
+
+4:00 PM
+
+Working on the chain compute project right now but thinking about this camera
+
+A more standard design could be this
+
+<img src="./devlog-images/alt-design.JPG"/>
+
+Still using the PS2 joystick for primary navigation
+
+Might be annoying but funny/unique too
+
+Dedicated back button since this is not a touch screen
+
+Should give it a bulge for basic grip
+
+---
+
+### 12/27/2026
 
 10:03 PM
 
